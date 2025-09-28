@@ -1,0 +1,14 @@
+streamlit==1.26.0
+py7zr==1.0.0
+docx2txt
+pdfplumber
+pandas
+matplotlib
+numpy
+nltk
+networkx
+scikit-learn
+spacy
+rake-nltk
+yake
+sentence-transformers
